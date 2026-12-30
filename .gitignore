@@ -1,0 +1,8 @@
+out/
+target/
+libs/
+deploy/
+data/
+sources.txt
+*.class
+.DS_Store

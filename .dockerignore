@@ -1,0 +1,5 @@
+out/
+target/
+.git/
+*.bat
+sources.txt

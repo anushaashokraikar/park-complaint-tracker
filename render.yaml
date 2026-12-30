@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: park-complaint-tracker
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    autoDeploy: true
